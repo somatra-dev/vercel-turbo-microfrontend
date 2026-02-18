@@ -1,0 +1,48 @@
+{
+  "$schema": "https://turborepo.dev/microfrontends/schema.json",
+  "applications": {
+    "root": {
+      "development": {
+        "local": {
+          "port": 3000
+        }
+      }
+    },
+    "admin": {
+      "development": {
+        "local": {
+          "port": 3001
+        }
+      },
+      "routing": [
+        {
+          "paths": ["/admin", "/admin/", "/admin/:path*"]
+        }
+      ]
+    },
+    "docs": {
+      "development": {
+        "local": {
+          "port": 4200
+        }
+      },
+      "routing": [
+        {
+          "paths": ["/docs", "/docs/", "/docs/:path*"]
+        }
+      ]
+    },
+    "vue-project": {
+      "development": {
+        "local": {
+          "port": 3002
+        }
+      },
+      "routing": [
+        {
+          "paths": ["/vue", "/vue/", "/vue/:path*"]
+        }
+      ]
+    }
+  }
+}
